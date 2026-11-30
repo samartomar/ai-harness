@@ -1,5 +1,14 @@
 # AIH — AI Development Assurance
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.** The work continues in separate
+> repositories: [aih-core](https://github.com/samartomar/aih-core),
+> [aih-scan](https://github.com/samartomar/aih-scan),
+> [aih-catalog](https://github.com/samartomar/aih-catalog),
+> [aih-extensions](https://github.com/samartomar/aih-extensions) and
+> [aih-ui](https://github.com/samartomar/aih-ui). Everything below describes the earlier
+> version and is kept for reference.
+
 [![CI](https://github.com/samartomar/ai-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/samartomar/ai-harness/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/samartomar/ai-harness/actions/workflows/codeql.yml/badge.svg)](https://github.com/samartomar/ai-harness/actions/workflows/codeql.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/samartomar/ai-harness/badge)](https://scorecard.dev/viewer/?uri=github.com/samartomar/ai-harness)
